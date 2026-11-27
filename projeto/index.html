@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Documento de planejamento do site AeroDrone - Portal de Regulamentação e Planejamento de Voo para Drones no Brasil (WDD231).">
+    <meta name="author" content="Lucas Mendes de Araújo">
+    <title>Planejamento do Site | AeroDrone</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="desktop.css" media="screen and (min-width: 700px)">
+</head>
+<body>
+
+    <header>
+        <h1>Planejamento do Site do Projeto</h1>
+        <p>WDD231 • Desenvolvimento Web Frontend I</p>
+    </header>
+
+    <main>
+        <section id="nome-site">
+            <h2>1. Nome do Site</h2>
+            <p><strong>Nome Escolhido:</strong> <span class="destaque-texto">AeroDrone</span></p>
+            <p><strong>Domínio Sugerido:</strong> aerodronebrasil.com.br</p>
+            <p><strong>Motivo da Escolha:</strong> O nome dá continuidade a projetos anteriores de desenvolvimento web e une diretamente o prefixo "Aero" (aviação, espaço aéreo e meteorologia) com "Drone". É direto, técnico, memorável e reflete perfeitamente um portal focado em operações seguras e regulamentadas de aeronaves remotamente pilotadas no Brasil.</p>
+        </section>
+
+        <section id="finalidade-site">
+            <h2>2. Finalidade do Site</h2>
+            <p>O <strong>AeroDrone</strong> é um Portal de Regulamentação e Planejamento de Voo para Drones no Brasil. A aplicação informativa e interativa será estruturada em <strong>três páginas</strong> dedicadas a auxiliar operadores de drones antes e durante suas operações:</p>
+            <ul>
+                <li><strong>Página 1 — Painel de Planejamento de Voo:</strong> Utiliza a API de Geolocalização do navegador e APIs remotas de mapas e condições meteorológicas (como velocidade do vento e clima local) para exibir a posição atual do operador e avaliar a viabilidade de decolagem.</li>
+                <li><strong>Página 2 — Guia de Regulamentação (JSON):</strong> Apresenta, a partir de dados estruturados em JSON com filtros dinâmicos, as principais normas brasileiras e as atribuições dos órgãos fiscalizadores (<strong>ANAC</strong>, <strong>DECEA</strong> e <strong>ANATEL</strong>).</li>
+                <li><strong>Página 3 — Checklist Pré-Voo e Registro de Missões:</strong> Oferece um checklist interativo de segurança pré-voo e um registro de planos de missão salvos localmente via API de armazenamento do navegador (<code>localStorage</code>).</li>
+            </ul>
+        </section>
+
+        <section id="cenarios">
+            <h2>3. Cenários (Público-Alvo)</h2>
+            <p>Abaixo estão perguntas feitas por visitantes que representam o público-alvo do portal:</p>
+            <ul>
+                <li><strong>Cenário 1 (Avaliação de Voo em Campo):</strong> <em>"Estou no local onde pretendo decolar meu drone. Qual é a minha localização exata e as condições atuais de vento e clima estão seguras para realizar o voo agora?"</em></li>
+                <li><strong>Cenário 2 (Consulta de Legislação Brasileira):</strong> <em>"Preciso saber quais exigências se aplicam ao peso do meu drone e qual órgão (ANAC, DECEA ou ANATEL) é responsável pelo registro da aeronave e pela solicitação de acesso ao espaço aéreo."</em></li>
+                <li><strong>Cenário 3 (Preparação e Histórico de Missão):</strong> <em>"Quero seguir um checklist de segurança antes de ligar os motores para não esquecer nenhuma verificação crítica, além de salvar o plano dessa missão no meu dispositivo."</em></li>
+            </ul>
+        </section>
+
+        <section id="esquema-cores">
+            <h2>4. Esquema de Cores</h2>
+            <p>A paleta foi escolhida para transmitir tecnologia, precisão aeronáutica e segurança, garantindo excelente contraste de leitura em todos os elementos:</p>
+
+            <div class="paleta-grid">
+                <div class="cor-card">
+                    <div class="cor-amostra amostra-primaria">#0B192C</div>
+                    <div class="cor-info">
+                        <strong>Azul Marinho Profundo</strong><br>
+                        Usado no cabeçalho, rodapé e títulos principais (<code>h1</code>, <code>h2</code>).
+                    </div>
+                </div>
+
+                <div class="cor-card">
+                    <div class="cor-amostra amostra-secundaria">#1E3E62</div>
+                    <div class="cor-info">
+                        <strong>Azul Ardósia</strong><br>
+                        Usado em subtítulos (<code>h3</code>), bordas laterais das seções e navegação.
+                    </div>
+                </div>
+
+                <div class="cor-card">
+                    <div class="cor-amostra amostra-destaque">#B5440B</div>
+                    <div class="cor-info">
+                        <strong>Laranja Queimado (Destaque)</strong><br>
+                        Usado em bordas de destaque, botões de ação e termos enfatizados.
+                    </div>
+                </div>
+
+                <div class="cor-card">
+                    <div class="cor-amostra amostra-fundo">#F4F7FA / #1A202C</div>
+                    <div class="cor-info">
+                        <strong>Cinza Gelo &amp; Grafite</strong><br>
+                        Fundo geral da página (<code>#F4F7FA</code>) com texto principal em grafite (<code>#1A202C</code>).
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tipografia">
+            <h2>5. Tipografia</h2>
+            <p>Foram selecionadas duas fontes do Google Fonts que equilibram estética tecnológica com máxima legibilidade:</p>
+
+            <h3>1. Orbitron (Títulos e Cabeçalhos)</h3>
+            <p><strong>Onde será usada:</strong> Título principal do site (<code>h1</code>), títulos de seção (<code>h2</code>) e logotipo. Transmite modernidade, engenharia e aviação.</p>
+            <div class="exemplo-fonte-titulo">Exemplo: AERODRONE — PLANEJAMENTO E REGULAMENTAÇÃO DE VOO</div>
+
+            <h3>2. Inter (Corpo de Texto e Navegação)</h3>
+            <p><strong>Onde será usada:</strong> Parágrafos, listas, menus de navegação, tabelas e formulários. É uma fonte sem serifa otimizada para telas, garantindo leitura limpa em dispositivos móveis e desktops.</p>
+            <div class="exemplo-fonte-corpo">Exemplo: Este parágrafo demonstra a clareza e o espaçamento da fonte Inter aplicada ao conteúdo informativo do portal.</div>
+        </section>
+
+        <section id="wireframe">
+            <h2>6. Wireframes da Página Inicial</h2>
+            <p>Esboços estruturais em preto e branco demonstrando a organização responsiva da página inicial para dispositivos móveis (viewport pequena) e telas maiores (desktop/tablet).</p>
+
+            <div class="wireframes-grid">
+                <figure>
+                    <img src="imagens/wireframe-mobile.jpg" alt="Wireframe em preto e branco para telas menores (Mobile): cabeçalho com menu hambúrguer, painel de voo com mapa e clima empilhados, lista de normas em bloco e checklist compacto." width="320" height="600" loading="lazy">
+                </figure>
+
+                <figure>
+                    <img src="imagens/wireframe-desktop.jpg" alt="Wireframe em preto e branco para telas maiores (Desktop): cabeçalho com menu horizontal, seção hero, grid com mapa interativo e clima ao lado dos cartões de regulamentação ANAC, DECEA e ANATEL, e checklist em 3 colunas." width="640" height="600" loading="lazy">
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AeroDrone | Lucas Mendes de Araújo • Planejamento de Projeto WDD231</p>
+    </footer>
+
+</body>
+</html>
