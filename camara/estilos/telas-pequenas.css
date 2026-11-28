@@ -40,9 +40,7 @@ body.dark-mode {
 }
 
 body {
-  font-size: 1rem;
-  line-height: 1.6;
-  font-family: "Roboto", sans-serif;
+  font: 1rem/1.6 "Roboto", sans-serif;
   color: var(--texto);
   background: var(--fundo);
 }
@@ -83,7 +81,8 @@ header {
 .header-container,
 .cartao-nivel-topo,
 .modal-cabecalho,
-.carrossel-controles {
+.carrossel-controles,
+.banner-visita {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -104,8 +103,6 @@ img {
 .marca-texto {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 0;
 }
 
 .nome-camara {
@@ -113,8 +110,16 @@ img {
   font-weight: 700;
 }
 
-.subtitulo-camara {
+.subtitulo-camara,
+.slogan,
+.dica-campo,
+dt,
+.cartao-local address {
   font-size: 0.85rem;
+  color: var(--texto-suave);
+}
+
+.subtitulo-camara {
   color: var(--borda);
 }
 
@@ -158,29 +163,31 @@ nav {
 .botao-modal,
 .botao-enviar,
 .botao-voltar,
-.botao-fechar-modal {
+.botao-fechar-modal,
+.visualizacao-botoes button,
+.botao-secundario {
   align-self: flex-start;
-  padding: 0.65rem 1.3rem;
-  border: 1px solid var(--transparente);
+  padding: 0.6rem 1.3rem;
   border-radius: 6px;
-  background: var(--ouro);
-  color: var(--azul-escuro);
   font-weight: 700;
   text-decoration: none;
   text-align: center;
 }
 
+.botao-cta,
+.botao-modal,
+.botao-enviar,
+.botao-voltar,
+.botao-fechar-modal {
+  border-color: var(--transparente);
+  background: var(--ouro);
+  color: var(--azul-escuro);
+}
+
 .visualizacao-botoes button,
 .botao-secundario {
-  align-self: flex-start;
-  padding: 0.55rem 1.3rem;
-  border: 1px solid var(--borda);
-  border-radius: 6px;
   background: var(--superficie);
   color: var(--titulo);
-  font-weight: 700;
-  text-decoration: none;
-  text-align: center;
 }
 
 .botao-carrossel {
@@ -190,7 +197,6 @@ nav {
   border-radius: 50%;
   background: var(--fundo);
   color: var(--titulo);
-  border-color: var(--borda);
 }
 
 .indicador-carrossel {
@@ -228,19 +234,25 @@ main {
   padding: 2rem 1rem 1rem;
 }
 
-main h1 {
+main h1,
+.cartao-local h2 {
   color: var(--titulo);
+}
+
+main h1 {
   font-size: clamp(1.9rem, 5vw, 2.6rem);
 }
 
 .heroi-container,
-.carrossel-janela {
+.carrossel-janela,
+.cartao-local figure {
   position: relative;
   border-radius: 10px;
   overflow: hidden;
 }
 
-.imagem-heroi {
+.imagem-heroi,
+.cartao-local img {
   width: 100%;
   height: auto;
   aspect-ratio: 2 / 1;
@@ -250,12 +262,15 @@ main h1 {
   padding: 0;
 }
 
+.cartao-local img {
+  aspect-ratio: 3 / 2;
+  border: 1px solid var(--borda);
+}
+
 .heroi-container::after {
   content: "";
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  inset: auto 0 0;
   height: clamp(56px, 35%, 110px);
   background: linear-gradient(to top, var(--gradiente-heroi), var(--transparente));
   pointer-events: none;
@@ -267,19 +282,20 @@ main h1 {
   right: clamp(10px, 3vw, 20px);
   z-index: 2;
   max-width: calc(100% - 20px);
-  padding: clamp(0.5rem, 1.8vw, 0.85rem) clamp(0.9rem, 3vw, 1.5rem);
   font-size: clamp(0.85rem, 2.2vw, 1rem);
 }
 
 .grid,
-.conteudo-principal-grid {
+.conteudo-principal-grid,
+.galeria-locais {
   display: grid;
   gap: 1.5rem;
 }
 
 .painel-secao,
 .cartao-membro,
-dialog {
+dialog,
+.cartao-local {
   background: var(--superficie);
   border: 1px solid var(--borda);
   border-top: 4px solid var(--ouro);
@@ -287,9 +303,15 @@ dialog {
   padding: 1.25rem;
 }
 
+.cartao-local {
+  background: var(--fundo);
+  justify-content: space-between;
+}
+
 .preco-plano,
 label,
-dd {
+dd,
+.banner-visita {
   font-weight: 700;
 }
 
@@ -305,13 +327,6 @@ main ul {
 #destaques-container,
 #clima-container {
   min-height: 180px;
-}
-
-.slogan,
-.dica-campo,
-dt {
-  font-size: 0.85rem;
-  color: var(--texto-suave);
 }
 
 .cartao-dados a {
@@ -337,9 +352,14 @@ dt {
   background: var(--nivel-1-bg);
 }
 
-.list .cartao-membro {
+.list .cartao-membro,
+.banner-visita {
   border-top: 1px solid var(--borda);
   border-left: 5px solid var(--ouro);
+}
+
+.banner-visita {
+  width: 100%;
 }
 
 .list img {
@@ -372,7 +392,9 @@ form,
 .carrossel-niveis,
 .acoes-confirmacao,
 .cartao-membro,
-.list {
+.list,
+.cartao-local,
+.modal-corpo {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
@@ -479,62 +501,8 @@ dl {
   border-top: 1px solid var(--borda);
 }
 
-.banner-visita {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-left: 5px solid var(--ouro);
-  border-radius: 8px;
-  padding: 0.9rem 1.2rem;
-  font-weight: 600;
-}
-
-.banner-visita.oculto {
-  display: none;
-}
-
-.botao-fechar-banner {
-  background: var(--transparente);
-  color: var(--texto-suave);
-  border: 1px solid var(--borda);
-  padding: 0.25rem 0.65rem;
-  font-size: 0.9rem;
-}
-
-.botao-fechar-banner:hover {
-  background: var(--ouro-hover);
-  color: var(--azul-escuro);
-}
-
-.dados-demograficos {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-  gap: 1rem;
-  margin-top: 0.75rem;
-}
-
-.dado-card {
-  background: var(--fundo);
-  border: 1px solid var(--borda);
-  border-radius: 8px;
-  padding: 1rem;
-}
-
-.dado-valor {
-  font-size: 1.35rem;
-  font-weight: 700;
-  color: var(--titulo);
-  margin: 0.25rem 0;
-}
-
 .galeria-locais {
-  display: grid;
-  gap: 1.5rem;
   margin-top: 1rem;
-  grid-template-columns: 1fr;
   grid-template-areas:
     "local1"
     "local2"
@@ -546,87 +514,11 @@ dl {
     "local8";
 }
 
-.cartao-local {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 0.75rem;
-  background: var(--fundo);
-  border: 1px solid var(--borda);
-  border-top: 4px solid var(--ouro);
-  border-radius: 10px;
-  padding: 1.1rem;
-}
-
-.cartao-local:nth-child(1) {
-  grid-area: local1;
-}
-
-.cartao-local:nth-child(2) {
-  grid-area: local2;
-}
-
-.cartao-local:nth-child(3) {
-  grid-area: local3;
-}
-
-.cartao-local:nth-child(4) {
-  grid-area: local4;
-}
-
-.cartao-local:nth-child(5) {
-  grid-area: local5;
-}
-
-.cartao-local:nth-child(6) {
-  grid-area: local6;
-}
-
-.cartao-local:nth-child(7) {
-  grid-area: local7;
-}
-
-.cartao-local:nth-child(8) {
-  grid-area: local8;
-}
-
-.cartao-local h2 {
-  color: var(--titulo);
-  font-size: 1.2rem;
-}
-
-.cartao-local figure {
-  margin: 0;
-  overflow: hidden;
-  border-radius: 8px;
-}
-
-.cartao-local img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  display: block;
-  padding: 0;
-}
-
 .cartao-local address {
   font-style: normal;
-  font-size: 0.85rem;
   font-weight: 600;
-  color: var(--texto-suave);
-}
-
-.modal-endereco {
-  font-style: normal;
-  font-weight: 600;
-  color: var(--texto-suave);
-  margin: 0.5rem 0 0.75rem;
 }
 
 .modal-corpo {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
   margin-top: 0.75rem;
 }
