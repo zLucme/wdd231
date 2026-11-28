@@ -262,8 +262,7 @@ figure {
 
 .botao-cta {
   position: absolute;
-  bottom: clamp(10px, 3vw, 20px);
-  right: clamp(10px, 3vw, 20px);
+  inset: auto clamp(10px, 3vw, 20px) clamp(10px, 3vw, 20px) auto;
   z-index: 2;
   max-width: calc(100% - 20px);
   font-size: clamp(0.85rem, 2.2vw, 1rem);
@@ -277,7 +276,8 @@ figure {
 
 .painel-secao,
 .cartao-membro,
-dialog {
+dialog,
+.cartao-local {
   background: var(--superficie);
   border: 1px solid var(--borda);
   border-top: 4px solid var(--ouro);
@@ -330,8 +330,8 @@ main ul {
 
 .list .cartao-membro,
 .banner-visita {
-  border-top: 1px solid var(--borda);
-  border-left: 5px solid var(--ouro);
+  border-width: 1px 1px 1px 5px;
+  border-left-color: var(--ouro);
 }
 
 .banner-visita {
@@ -369,7 +369,9 @@ form,
 .carrossel-niveis,
 .acoes-confirmacao,
 .cartao-membro,
-.list {
+.list,
+.cartao-local,
+.modal-corpo {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
@@ -492,15 +494,8 @@ dl {
 }
 
 .cartao-local {
-  display: flex;
-  flex-direction: column;
   justify-content: space-between;
-  gap: 0.85rem;
   background: var(--fundo);
-  border: 1px solid var(--borda);
-  border-top: 4px solid var(--ouro);
-  border-radius: 10px;
-  padding: 1.25rem;
 }
 
 address {
@@ -509,8 +504,5 @@ address {
 }
 
 .modal-corpo {
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
   margin-top: 0.75rem;
 }
