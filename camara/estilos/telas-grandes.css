@@ -1,3 +1,25 @@
+@media screen and (min-width: 641px) {
+  .galeria-locais {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "local1 local1"
+      "local2 local3"
+      "local4 local4"
+      "local5 local6"
+      "local7 local8";
+  }
+
+  .cartao-local img {
+    transition: transform 0.35s ease, filter 0.35s ease, box-shadow 0.35s ease;
+  }
+
+  .cartao-local img:hover {
+    transform: scale(1.04);
+    filter: brightness(1.06) contrast(1.04);
+    box-shadow: 0 8px 18px var(--sombra);
+  }
+}
+
 @media screen and (min-width: 768px) {
   #btn-hamburguer {
     display: none;
@@ -67,5 +89,15 @@
 
   .controles-cabecalho {
     order: 3;
+  }
+}
+
+@media screen and (min-width: 1025px) {
+  .galeria-locais {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "local1 local1 local2 local3"
+      "local4 local5 local6 local6"
+      "local7 local7 local8 local8";
   }
 }

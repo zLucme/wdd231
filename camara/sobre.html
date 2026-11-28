@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nós | Câmara de Comércio de Monte Mor</title>
+  <meta name="description" content="Conheça a história, missão, valores e os principais pontos de interesse de Monte Mor.">
+  <meta name="author" content="Lucas Mendes de Araújo">
+
+  <link rel="icon" href="imagens/camara.ico" type="image/x-icon">
+  <link rel="preload" as="image" href="imagens/camara.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;600;700&display=swap" rel="stylesheet">
+  </noscript>
+
+  <meta property="og:title" content="Sobre Nós | Câmara de Comércio de Monte Mor">
+  <meta property="og:description" content="Conheça os dados demográficos, a força econômica e os principais pontos de interesse de Monte Mor.">
+  <meta property="og:image" content="https://zlucme.github.io/wdd231/camara/imagens/camara-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://zlucme.github.io/wdd231/camara/sobre.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Câmara de Comércio de Monte Mor">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sobre Nós | Câmara de Comércio de Monte Mor">
+  <meta name="twitter:description" content="Conheça os dados demográficos, a força econômica e os principais pontos de interesse de Monte Mor.">
+  <meta name="twitter:image" content="https://zlucme.github.io/wdd231/camara/imagens/camara-og.jpg">
+
+  <link rel="stylesheet" href="estilos/telas-pequenas.css">
+  <link rel="stylesheet" href="estilos/telas-grandes.css" media="(min-width: 641px)">
+
+  <script type="module" src="scripts/sobre.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <div class="marca">
+        <img src="imagens/camara.jpg" alt="Logótipo da Câmara de Comércio de Monte Mor" class="logo-camara" width="50" height="50">
+        <div class="marca-texto">
+          <span class="nome-camara">Monte Mor</span>
+          <span class="subtitulo-camara">Câmara de Comércio</span>
+        </div>
+      </div>
+
+      <div class="controles-cabecalho">
+        <button id="modo-escuro" aria-label="Alternar tema claro e escuro">&#9790;</button>
+        <button id="btn-hamburguer" aria-label="Abrir menu de navegação" aria-expanded="false">&#9776;</button>
+      </div>
+
+      <nav id="menu-navegacao" aria-label="Navegação principal">
+        <ul id="lista-menu">
+          <li><a href="index.html">Página Inicial</a></li>
+          <li><a href="diretorio.html">Diretório</a></li>
+          <li><a href="associacao.html">Associe-se</a></li>
+          <li><a href="sobre.html" class="active" aria-current="page">Sobre</a></li>
+          <li><a role="link" title="Em breve" aria-disabled="true">Eventos</a></li>
+          <li><a role="link" title="Em breve" aria-disabled="true">Podcast</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Descubra Monte Mor</h1>
+    <p class="intro">Conheça os dados demográficos, a força econômica e os principais pontos de interesse da nossa cidade.</p>
+
+    <aside id="banner-visita" class="painel-secao banner-visita" aria-live="polite">
+      <p id="mensagem-visita">Carregando informações da sua visita...</p>
+    </aside>
+
+    <section class="painel-secao" aria-labelledby="titulo-demografia">
+      <h2 id="titulo-demografia">Panorama Demográfico e Econômico</h2>
+      <p class="slogan">Localizada estrategicamente na Região Metropolitana de Campinas (RMC), Monte Mor combina qualidade de vida, tradição cultural e forte expansão industrial e comercial.</p>
+
+      <dl class="lista-resumo">
+        <div class="item-resumo">
+          <dt>População Estimada (IBGE)</dt>
+          <dd>Mais de 67.000 habitantes em contínuo crescimento urbano e residencial</dd>
+        </div>
+        <div class="item-resumo">
+          <dt>Localização Estratégica</dt>
+          <dd>Acesso direto pela Rodovia SP-101, a 25 minutos de Campinas e próximo ao Aeroporto de Viracopos</dd>
+        </div>
+        <div class="item-resumo">
+          <dt>Vocação Econômica</dt>
+          <dd>Polos industriais diversificados, comércio varejista ativo, setor de serviços e agronegócio</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="painel-secao" aria-labelledby="titulo-galeria">
+      <h2 id="titulo-galeria">Pontos de Interesse em Monte Mor</h2>
+      <p class="slogan">Explore os locais que fazem de Monte Mor um excelente lugar para viver, visitar e investir.</p>
+
+      <div id="galeria-locais" class="galeria-locais">
+        <p>Carregando pontos de interesse...</p>
+      </div>
+    </section>
+
+    <dialog id="modal-local" class="modal-nivel" aria-labelledby="titulo-modal-local">
+      <div class="modal-cabecalho">
+        <h3 id="titulo-modal-local">Detalhes do Local</h3>
+        <span class="nivel nivel-3">Monte Mor • SP</span>
+      </div>
+      <div class="modal-corpo">
+        <p id="modal-local-endereco" class="slogan"></p>
+        <p id="modal-local-descricao"></p>
+        <p id="modal-local-detalhes"></p>
+        <button type="button" id="btn-fechar-modal-local" class="botao-fechar-modal">Fechar</button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer>
+    <div class="footer-bloco footer-contato">
+      <h2>Câmara de Comércio de Monte Mor</h2>
+      <p>Rua Salomão Haddad Baruque, 100</p>
+      <p>Monte Mor, SP - CEP 13190-000</p>
+      <p>contato@camaramontemor.org.br</p>
+      <p>(19) 3879-1000</p>
+    </div>
+
+    <div class="footer-bloco footer-redes">
+      <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Acessar nosso canal no YouTube">
+        <svg viewBox="0 0 24 24" class="icone-rede" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </a>
+      <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Acessar nosso perfil no X">
+        <svg viewBox="0 0 24 24" class="icone-rede" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Acessar nosso perfil no LinkedIn">
+        <svg viewBox="0 0 24 24" class="icone-rede" aria-hidden="true"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c-.95 0-1.72-.77-1.72-1.72s.77-1.72 1.72-1.72 1.72.77 1.72 1.72-.77 1.72-1.72 1.72m1.4 9.74v-8.37H5.06v8.37z"/></svg>
+      </a>
+    </div>
+
+    <div class="footer-bloco footer-desenvolvimento">
+      <p>Projeto de Aula WDD 231</p>
+      <p>Lucas Mendes de Araújo &copy;</p>
+      <p><span id="ano-copyright"></span> Monte Mor Câmara de Comércio</p>
+      <p>Última Modificação: <span id="ultima-modificacao"></span></p>
+    </div>
+  </footer>
+</body>
+</html>
