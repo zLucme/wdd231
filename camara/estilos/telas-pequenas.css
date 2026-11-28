@@ -110,17 +110,17 @@ img {
   font-weight: 700;
 }
 
-.subtitulo-camara,
+.subtitulo-camara {
+  font-size: 0.85rem;
+  color: var(--borda);
+}
+
 .slogan,
 .dica-campo,
 dt,
-.cartao-local address {
+address {
   font-size: 0.85rem;
   color: var(--texto-suave);
-}
-
-.subtitulo-camara {
-  color: var(--borda);
 }
 
 .controles-cabecalho button {
@@ -159,26 +159,14 @@ nav {
   border-bottom: 1px solid var(--sombra);
 }
 
-.botao-cta,
-.botao-modal,
-.botao-enviar,
-.botao-voltar,
-.botao-fechar-modal,
-.visualizacao-botoes button,
-.botao-secundario {
+[class^="botao-"],
+.visualizacao-botoes button {
   align-self: flex-start;
   padding: 0.6rem 1.3rem;
   border-radius: 6px;
   font-weight: 700;
   text-decoration: none;
   text-align: center;
-}
-
-.botao-cta,
-.botao-modal,
-.botao-enviar,
-.botao-voltar,
-.botao-fechar-modal {
   border-color: var(--transparente);
   background: var(--ouro);
   color: var(--azul-escuro);
@@ -186,6 +174,7 @@ nav {
 
 .visualizacao-botoes button,
 .botao-secundario {
+  border-color: var(--borda);
   background: var(--superficie);
   color: var(--titulo);
 }
@@ -195,6 +184,7 @@ nav {
   height: 42px;
   padding: 0;
   border-radius: 50%;
+  border-color: var(--borda);
   background: var(--fundo);
   color: var(--titulo);
 }
@@ -207,13 +197,7 @@ nav {
   background: var(--transparente);
 }
 
-.botao-cta:hover,
-.botao-modal:hover,
-.botao-enviar:hover,
-.botao-voltar:hover,
-.botao-fechar-modal:hover,
-.botao-secundario:hover,
-.botao-carrossel:hover,
+[class^="botao-"]:hover,
 .visualizacao-botoes button:hover,
 #lista-menu a.active,
 .ativo {
@@ -234,18 +218,18 @@ main {
   padding: 2rem 1rem 1rem;
 }
 
-main h1,
+main h1 {
+  color: var(--titulo);
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+}
+
 .cartao-local h2 {
   color: var(--titulo);
 }
 
-main h1 {
-  font-size: clamp(1.9rem, 5vw, 2.6rem);
-}
-
 .heroi-container,
 .carrossel-janela,
-.cartao-local figure {
+figure {
   position: relative;
   border-radius: 10px;
   overflow: hidden;
@@ -286,16 +270,14 @@ main h1 {
 }
 
 .grid,
-.conteudo-principal-grid,
-.galeria-locais {
+.conteudo-principal-grid {
   display: grid;
   gap: 1.5rem;
 }
 
 .painel-secao,
 .cartao-membro,
-dialog,
-.cartao-local {
+dialog {
   background: var(--superficie);
   border: 1px solid var(--borda);
   border-top: 4px solid var(--ouro);
@@ -303,15 +285,9 @@ dialog,
   padding: 1.25rem;
 }
 
-.cartao-local {
-  background: var(--fundo);
-  justify-content: space-between;
-}
-
 .preco-plano,
 label,
-dd,
-.banner-visita {
+dd {
   font-weight: 700;
 }
 
@@ -360,6 +336,7 @@ main ul {
 
 .banner-visita {
   width: 100%;
+  font-weight: 700;
 }
 
 .list img {
@@ -392,9 +369,7 @@ form,
 .carrossel-niveis,
 .acoes-confirmacao,
 .cartao-membro,
-.list,
-.cartao-local,
-.modal-corpo {
+.list {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
@@ -502,6 +477,8 @@ dl {
 }
 
 .galeria-locais {
+  display: grid;
+  gap: 1.5rem;
   margin-top: 1rem;
   grid-template-areas:
     "local1"
@@ -514,11 +491,26 @@ dl {
     "local8";
 }
 
-.cartao-local address {
+.cartao-local {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.85rem;
+  background: var(--fundo);
+  border: 1px solid var(--borda);
+  border-top: 4px solid var(--ouro);
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+address {
   font-style: normal;
   font-weight: 600;
 }
 
 .modal-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
   margin-top: 0.75rem;
 }

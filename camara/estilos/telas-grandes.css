@@ -35,7 +35,7 @@
     gap: 0.5rem;
   }
 
-  #lista-menu li a {
+  #lista-menu a {
     border-bottom: none;
     border-radius: 6px;
     padding: 0.5rem 0.8rem;
