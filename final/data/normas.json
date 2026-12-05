@@ -1,0 +1,178 @@
+[
+    {
+        "id": 1,
+        "orgao": "ANAC",
+        "codigo": "RBAC-E nº 94 - Classe 3",
+        "titulo": "Cadastro Obrigatório no Sistema SISANT",
+        "categoria": "Registro de Aeronave",
+        "nivelRisco": "Acima de 250g até 25kg",
+        "requisito": "Certidão SISANT válida e prefixo visível",
+        "resumo": "Toda aeronave remotamente pilotada com peso máximo de decolagem superior a 250g deve ser cadastrada no sistema SISANT da ANAC antes de qualquer operação.",
+        "penalidade": "Multa administrativa, apreensão da aeronave e suspensão do direito de operação conforme o Código Brasileiro de Aeronáutica."
+    },
+    {
+        "id": 2,
+        "orgao": "ANAC",
+        "codigo": "RBAC-E nº 94 - E94.103",
+        "titulo": "Distância Mínima de 30 Metros de Terceiros",
+        "categoria": "Segurança Operacional",
+        "nivelRisco": "Todas as classes acima de 250g",
+        "requisito": "Afastamento horizontal mínimo de 30m",
+        "resumo": "É proibido operar drones a menos de 30 metros horizontais de pessoas não anuentes, exceto se houver barreira mecânica capaz de isolar e proteger os terceiros.",
+        "penalidade": "Autuação pela ANAC e responsabilização civil e penal por exposição de terceiros a perigo (Art. 132 do Código Penal)."
+    },
+    {
+        "id": 3,
+        "orgao": "ANAC",
+        "codigo": "RBAC-E nº 94 - E94.105",
+        "titulo": "Idade Mínima do Piloto Remoto",
+        "categoria": "Habilitação",
+        "nivelRisco": "Aeronaves acima de 250g",
+        "requisito": "Idade mínima de 18 anos completos",
+        "resumo": "Pilotos remotos e observadores de drones com peso máximo de decolagem acima de 250g devem ter no mínimo 18 anos de idade.",
+        "penalidade": "Interdição imediata do voo e autuação do responsável legal ou proprietário da aeronave."
+    },
+    {
+        "id": 4,
+        "orgao": "ANAC",
+        "codigo": "RBAC-E nº 94 - E94.107",
+        "titulo": "Porte Obrigatório de Documentação",
+        "categoria": "Documentação",
+        "nivelRisco": "Operações acima de 250g",
+        "requisito": "Manual de voo, ARO e Certidão SISANT",
+        "resumo": "Durante toda a operação, o piloto deve portar em meio físico ou digital a Certidão de Cadastro SISANT, o manual do fabricante e a Avaliação de Risco Operacional.",
+        "penalidade": "Infração administrativa sujeita a advertência ou multa em caso de fiscalização em campo."
+    },
+    {
+        "id": 5,
+        "orgao": "ANAC",
+        "codigo": "RBAC-E nº 94 - E94.111",
+        "titulo": "Seguro RETA Obrigatório",
+        "categoria": "Seguro Aeronáutico",
+        "nivelRisco": "Operações não recreativas acima de 250g",
+        "requisito": "Apólice de seguro RETA vigente",
+        "resumo": "Operações comerciais, corporativas ou institucionais com aeronaves acima de 250g exigem contratação de seguro com cobertura de danos a terceiros.",
+        "penalidade": "Multa severa e impedimento imediato da atividade aérea."
+    },
+    {
+        "id": 6,
+        "orgao": "ANAC",
+        "codigo": "RBAC-E nº 94 - Classe 2",
+        "titulo": "Licença e Certificado Médico (CMA)",
+        "categoria": "Habilitação Avançada",
+        "nivelRisco": "Acima de 25kg até 150kg",
+        "requisito": "Licença ANAC, habilitação e CMA válido",
+        "resumo": "Operações com drones da Classe 2 ou voos acima de 400 pés exigem piloto licenciado, projeto autorizado pela ANAC e Certificado Médico Aeronáutico.",
+        "penalidade": "Cassação de autorizações, multa elevada e enquadramento por exercício irregular da atividade aérea."
+    },
+    {
+        "id": 7,
+        "orgao": "DECEA",
+        "codigo": "ICA 100-40 - SARPAS",
+        "titulo": "Solicitação de Acesso ao Espaço Aéreo",
+        "categoria": "Controle de Tráfego",
+        "nivelRisco": "Qualquer peso em espaço aéreo brasileiro",
+        "requisito": "Protocolo aprovado no sistema SARPAS NG",
+        "resumo": "Todo voo de drone no espaço aéreo brasileiro deve ser previamente solicitado e aprovado no portal SARPAS do DECEA, respeitando os prazos de antecedência.",
+        "penalidade": "Intervenção das autoridades aeronáuticas e policiais, retenção do equipamento e processo administrativo no DECEA."
+    },
+    {
+        "id": 8,
+        "orgao": "DECEA",
+        "codigo": "ICA 100-40 - Limite Vertical",
+        "titulo": "Altura Máxima Padrão de 120 Metros (400 Pés)",
+        "categoria": "Perfil de Voo",
+        "nivelRisco": "Operações VLOS e EVLOS padrão",
+        "requisito": "Teto máximo de 120m AGL (acima do solo)",
+        "resumo": "O limite padrão de altura para operações recreativas e comerciais sem segregação de espaço aéreo é de 120 metros (400 pés) em relação ao solo.",
+        "penalidade": "Violação de espaço aéreo controlado sujeita a sanções administrativas e criminais (Art. 261 do Código Penal)."
+    },
+    {
+        "id": 9,
+        "orgao": "DECEA",
+        "codigo": "ICA 100-40 - Aeródromos",
+        "titulo": "Zonas de Proteção de Aeródromos e Helipontos",
+        "categoria": "Restrição Geográfica",
+        "nivelRisco": "Entorno de pistas e helipontos",
+        "requisito": "Análise de zona de aproximação e autorização específica",
+        "resumo": "Voos próximos a aeroportos, aeródromos e helipontos possuem restrições rígidas de altura e distância, exigindo análise dedicada do controle de tráfego aéreo.",
+        "penalidade": "Crime contra a segurança do transporte aéreo com pena de reclusão e apreensão imediata da aeronave."
+    },
+    {
+        "id": 10,
+        "orgao": "DECEA",
+        "codigo": "ICA 100-40 - VLOS",
+        "titulo": "Operação em Linha de Visada Visual (VLOS)",
+        "categoria": "Regra de Voo",
+        "nivelRisco": "Operações padrão sem observador",
+        "requisito": "Contato visual direto com o drone sem auxílio óptico",
+        "resumo": "Na modalidade VLOS, o piloto deve manter contato visual contínuo e direto com a aeronave durante todo o voo para evitar colisões com obstáculos ou aeronaves tripuladas.",
+        "penalidade": "Cancelamento da autorização SARPAS e autuação por operação em desacordo com o perfil autorizado."
+    },
+    {
+        "id": 11,
+        "orgao": "DECEA",
+        "codigo": "ICA 100-40 - Áreas Restritas",
+        "titulo": "Proibição sobre Instalações Críticas e Presídios",
+        "categoria": "Segurança Nacional",
+        "nivelRisco": "Zonas proibidas (SBP) e restritas (SBR)",
+        "requisito": "Anuência expressa da autoridade responsável",
+        "resumo": "É proibido sobrevoar estabelecimentos prisionais, instalações militares, usinas de energia, subestações e áreas de segurança sem autorização formal.",
+        "penalidade": "Prisão em flagrante, perda do equipamento e responsabilização criminal."
+    },
+    {
+        "id": 12,
+        "orgao": "DECEA",
+        "codigo": "ICA 100-40 - Prioridade",
+        "titulo": "Prioridade Absoluta de Aeronaves Tripuladas",
+        "categoria": "Direito de Passagem",
+        "nivelRisco": "Todo o espaço aéreo nacional",
+        "requisito": "Pouso imediato ao detectar aeronave tripulada",
+        "resumo": "Aeronaves tripuladas (aviões, helicópteros e planadores) têm prioridade absoluta. Ao avistar ou ouvir uma aeronave próxima, o piloto deve reduzir altitude e pousar imediatamente.",
+        "penalidade": "Responsabilização integral por incidente ou acidente aeronáutico."
+    },
+    {
+        "id": 13,
+        "orgao": "ANATEL",
+        "codigo": "Ato nº 14448 - Homologação",
+        "titulo": "Certificação Obrigatória de Radiofrequência",
+        "categoria": "Telecomunicações",
+        "nivelRisco": "Todos os drones com rádio controle ou Wi-Fi",
+        "requisito": "Selo ANATEL e número de homologação ativo",
+        "resumo": "Os transmissores de comando e telemetria de vídeo do drone e do controle remoto devem ser homologados pela ANATEL para operar no Brasil.",
+        "penalidade": "Apreensão do equipamento pela fiscalização da ANATEL ou Receita Federal e multa administrativa."
+    },
+    {
+        "id": 14,
+        "orgao": "ANATEL",
+        "codigo": "Resolução nº 680 - Espectro",
+        "titulo": "Operação em Faixas de Radiação Restrita",
+        "categoria": "Espectro Eletromagnético",
+        "nivelRisco": "Frequências de 2,4 GHz e 5,8 GHz",
+        "requisito": "Potência dentro dos limites regulamentados",
+        "resumo": "Drones recreativos e comerciais leves operam em caráter secundário nas faixas de 2,4 GHz e 5,8 GHz, não podendo causar interferência em serviços primários.",
+        "penalidade": "Interdição do transmissor e multa por uso não autorizado de espectro de radiofrequência."
+    },
+    {
+        "id": 15,
+        "orgao": "ANATEL",
+        "codigo": "Declaração de Conformidade",
+        "titulo": "Homologação para Uso Próprio (Importados)",
+        "categoria": "Regularização",
+        "nivelRisco": "Drones adquiridos no exterior sem selo nacional",
+        "requisito": "Processo via sistema Mosaico/SCH da ANATEL",
+        "resumo": "Proprietários de drones trazidos do exterior sem etiqueta brasileira devem solicitar a homologação individual por Declaração de Conformidade antes de voar.",
+        "penalidade": "Retenção do aparelho em fiscalizações aeroportuárias ou de campo por ausência de certificação."
+    },
+    {
+        "id": 16,
+        "orgao": "ANATEL",
+        "codigo": "Ato nº 14448 - Amplificadores",
+        "titulo": "Proibição de Amplificadores de Sinal Não Homologados",
+        "categoria": "Integridade de Sinal",
+        "nivelRisco": "Modificações de antena e boosters",
+        "requisito": "Manutenção das características originais certificadas",
+        "resumo": "A instalação de amplificadores de potência (boosters) ou antenas modificadas que alterem a potência irradiada invalida a homologação do rádio.",
+        "penalidade": "Cassação da homologação do equipamento, apreensão e sanções previstas na Lei Geral de Telecomunicações."
+    }
+]

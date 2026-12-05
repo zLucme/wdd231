@@ -1,0 +1,71 @@
+.topo-barra {
+padding: 1rem 1.5rem;
+}
+
+.marca-nome {
+font-size: 1.5rem;
+}
+
+.btn-menu {
+display: none;
+}
+
+.menu-lista {
+display: flex;
+flex-direction: row;
+padding: 0 1.5rem;
+}
+
+.menu-lista a {
+border-bottom: none;
+border-right: 1px solid #334155;
+padding: 0.9rem 1.35rem;
+}
+
+.menu-lista li:first-child a {
+border-left: 1px solid #334155;
+}
+
+main {
+padding: 2rem 1.5rem 3rem;
+gap: 1.75rem;
+}
+
+.hero {
+padding: 2.25rem 2rem;
+}
+
+.hero h1 {
+font-size: 1.85rem;
+}
+
+.hero p {
+font-size: 1.05rem;
+max-width: 72ch;
+}
+
+.grid-duplo {
+grid-template-columns: repeat(2, 1fr);
+gap: 1.5rem;
+}
+
+.grid-triplo {
+grid-template-columns: repeat(3, 1fr);
+gap: 1.25rem;
+}
+
+.painel-metricas {
+grid-template-columns: repeat(2, 1fr);
+gap: 0.85rem;
+}
+
+.mapa-container {
+height: 380px;
+}
+
+footer {
+flex-direction: row;
+justify-content: space-between;
+padding: 1.5rem 2rem;
+text-align: left;
+}
